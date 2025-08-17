@@ -1,0 +1,22 @@
+{
+  "name": "jupiter",
+  "version": "1.0.0",
+  "description": "JavaScript Design Patterns with Counter Examples",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "prettier": {
+    "semi": true,
+    "singleQuote": true,
+    "tabWidth": 2,
+    "trailingComma": "es5",
+    "printWidth": 80,
+    "bracketSpacing": true,
+    "arrowParens": "avoid"
+  },
+  "dependencies": {
+    "prettier": "^3.6.2"
+  }
+}
